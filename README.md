@@ -13,15 +13,6 @@ Tailwind CSS v4 utilities that keep your content clear of the notch, the status 
 1. [Quick start](#quick-start)
 2. [One rule: plus, or at least](#one-rule-plus-or-at-least)
 3. [Recipes](#recipes)
-   1. [Sticky header](#sticky-header)
-   2. [Bottom tab bar](#bottom-tab-bar)
-   3. [Floating button](#floating-button)
-   4. [Page gutters](#page-gutters)
-   5. [Modal](#modal)
-   6. [Full-height panel](#full-height-panel)
-   7. [Edge-to-edge image](#edge-to-edge-image)
-   8. [Anchor links under a sticky header](#anchor-links-under-a-sticky-header)
-   9. [A component away from the edge](#a-component-away-from-the-edge)
 4. [Reference](#reference)
    1. [Utilities](#utilities)
    2. [Viewport sizes](#viewport-sizes)
@@ -222,7 +213,6 @@ Here `<top>`, `<bottom>`, `<left>` and `<right>` stand for the insets.
   - The result is right for a `fixed` element, or an `absolute` one whose containing block covers the screen.
   - A `fixed` element is positioned against an ancestor instead when that ancestor has `transform`, `translate`, `scale` or `rotate` (Tailwind's `translate-*`, `scale-*` and `rotate-*` set these, even at `translate-x-0` or `scale-100`), `filter`, `backdrop-filter`, `perspective`, `contain: layout` or `contain: paint`, or `will-change` naming one of them.
 - **Height cap:** pair a fraction with the additive cap (`max-h-dvh-safe-4`), whose box has the same middle. With the `-or-` cap, the two gaps come out unequal when only one inset is smaller than the gap.
-- **Nuxt UI:** in Nuxt UI 4, the [modal recipe](#modal) replaces the classes of the default modal (`top-1/2 … max-h-[calc(100dvh-2rem)]`). The `scrollable` modal is placed by a grid overlay instead, so these classes do not apply to it.
 
 For the `-or-` behaviour, center without a transform, the way browsers center a modal `<dialog>`. With insets on all four sides, `auto` margins and a capped size, the gaps are equal by construction:
 
