@@ -43,7 +43,17 @@ jobs:
         run: npm test
 
       - name: Update npm (trusted publishing needs npm >= 11.5.1)
-        run: npm install -g npm@^11.5.1
+        run: |
+          npm install -g npm@^11.5.1
+          npm --version
 
       - name: Publish package
-        run: npm publish
+        # Authenticate through OIDC only. setup-node writes a placeholder
+        # NODE_AUTH_TOKEN into .npmrc, and npm silently falls back to it when the
+        # OIDC exchange fails, which turns any trusted-publishing problem into a
+        # misleading "404 Not Found - PUT". With an empty token, a failed exchange
+        # stops with an authentication error instead, and --loglevel verbose
+        # shows the OIDC steps.
+        env:
+          NODE_AUTH_TOKEN: ""
+        run: npm publish --loglevel verbose
