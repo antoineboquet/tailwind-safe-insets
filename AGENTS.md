@@ -74,7 +74,7 @@ When a change affects a figure, edit `docs/figures/build.mjs`, run `node docs/fi
 5. Push a tag `v<x.y.z>`: the publish workflow checks that the tag matches `package.json` and publishes to npm with provenance.
 6. Create the GitHub release for the tag, with the CHANGELOG section as notes.
 
-If the publish step fails to authenticate, check the trusted publisher on npmjs.com (package settings → Trusted publishing). Its owner (`antoineboquet`), repository (`tailwind-safe-insets`) and workflow file (`publish.yml`) must match exactly, case included, and its environment must stay empty, since the job does not use one. Once fixed, re-run the failed job: the tag does not need to change.
+If the publish step fails to authenticate, check the trusted publisher on npmjs.com (package settings → Trusted publishing). Its owner (`antoineboquet`), repository (`tailwind-safe-insets`) and workflow file (`publish.yml`) must match exactly, case included, and its environment must stay empty, since the job does not use one. A trusted publisher that has never completed a successful publish expires 48 hours after it is created, so recreate it if needed; once it has published, it no longer expires. Once fixed, re-run the failed job: the tag does not need to change.
 
 ## Writing style
 
