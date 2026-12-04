@@ -55,8 +55,8 @@ If you merge classes with `cn()` or `twMerge`, also add the [tailwind-merge help
 Every utility comes in three forms:
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/forms.dark.svg">
-  <img alt="On an iPhone with a 34px inset: pb-safe gives 34px, pb-safe-6 gives 58px, pb-safe-or-6 gives 34px. On a desktop with no inset: 0, 24px and 24px." src="docs/figures/forms.light.svg" width="768">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antoineboquet/tailwind-safe-insets/main/docs/figures/forms.dark.svg">
+  <img alt="On an iPhone with a 34px inset: pb-safe gives 34px, pb-safe-6 gives 58px, pb-safe-or-6 gives 34px. On a desktop with no inset: 0, 24px and 24px." src="https://raw.githubusercontent.com/antoineboquet/tailwind-safe-insets/main/docs/figures/forms.light.svg" width="768">
 </picture>
 
 - **`pb-safe-6`** adds the value to the inset. Use it when content needs its usual spacing on top of the device chrome: headers, page gutters, text.
@@ -104,8 +104,8 @@ In landscape, the notch side gets the extra room:
 `top-1/2` centers in the viewport, so a tall modal reaches the status bar. `top-safe-1/2` centers between the insets, and `max-h-dvh-safe-4` keeps 1rem clear of each one:
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/modal.dark.svg">
-  <img alt="Left: a modal with top-1/2 and max-h-[calc(100dvh-2rem)] overlaps the status bar and the home indicator. Right: with top-safe-1/2 and max-h-dvh-safe-4 it stays 1rem clear of each inset." src="docs/figures/modal.light.svg" width="600">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antoineboquet/tailwind-safe-insets/main/docs/figures/modal.dark.svg">
+  <img alt="Left: a modal with top-1/2 and max-h-[calc(100dvh-2rem)] overlaps the status bar and the home indicator. Right: with top-safe-1/2 and max-h-dvh-safe-4 it stays 1rem clear of each inset." src="https://raw.githubusercontent.com/antoineboquet/tailwind-safe-insets/main/docs/figures/modal.light.svg" width="600">
 </picture>
 
 ```html
@@ -149,8 +149,8 @@ The header's height includes the top inset, so the scroll offset must too:
 A footer with `pb-safe-4` is right at the bottom of a page, but adds 34px for nothing inside a card or a drawer. `safe-none` zeroes the insets for an element and everything inside it:
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/opt-out.dark.svg">
-  <img alt="A footer with pb-safe-4 gets 50px at the screen edge, also 50px inside a card, which wastes 34px, and 16px inside a card with safe-none." src="docs/figures/opt-out.light.svg" width="664">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antoineboquet/tailwind-safe-insets/main/docs/figures/opt-out.dark.svg">
+  <img alt="A footer with pb-safe-4 gets 50px at the screen edge, also 50px inside a card, which wastes 34px, and 16px inside a card with safe-none." src="https://raw.githubusercontent.com/antoineboquet/tailwind-safe-insets/main/docs/figures/opt-out.light.svg" width="664">
 </picture>
 
 ```html
@@ -360,7 +360,7 @@ The tests compile the utilities with Tailwind and check the generated CSS:
 - that every utility writes the same property, reads the same theme token and sorts in the same order as its Tailwind counterpart;
 - the viewport sizes and fractions against the core utilities they stand in for (`max-h-*`, `top-1/2`…), and the viewport sizes against the size tokens they must not read;
 - that every tailwind-merge decision matches the one for the core counterparts;
-- that every safe class in the README and `llms.txt` examples exists, that the classes `llms.txt` lists as non-existent do not, and that the summary above matches the headings.
+- that every safe class in the README and `llms.txt` examples exists, that the classes `llms.txt` lists as non-existent do not, that the summary above lists every section, and that the figures use absolute URLs.
 
 They also type-check the helper. CI runs them against Tailwind CSS 4.0.0 and the latest release. The tailwind-merge helper is tested in CI against the locked tailwind-merge release and against 3.0.0.
 

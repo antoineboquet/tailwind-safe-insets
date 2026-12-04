@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.0 (unreleased)
+## 0.2.0 (2026-12-04)
 
 ### Added
 
@@ -19,6 +19,6 @@
 
 The output of every utility that existed in 0.1.0 is unchanged.
 
-## 0.1.0
+## 0.1.0 (2026-09-25)
 
 First release.
